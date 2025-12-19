@@ -1,0 +1,17 @@
+[project]
+name = "git-doc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "aiofiles>=23.2.1",
+    "gitpython>=3.1.45",
+    "jsonpatch>=1.33",
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "networkx>=3.2.1",
+    "openai>=2.13.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+]
